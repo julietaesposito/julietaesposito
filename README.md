@@ -1,16 +1,18 @@
-## Hi there 👋
+<h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, I'm Julieta Esposito</h1>
+<img align="right" width=300px alt="Data" src="https://media.giphy.com/media/3ohs4BSacFKI7A717y/giphy.gif">
+<h2>About me</h2>
 
-<!--
-**julietaesposito/julietaesposito** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+✔ Data Analyst in the making, with 3.5+ years of experience as an External Auditor at EY, working with financial entities. <br>
+✔ I bring a rare combination: solid financial/regulatory domain knowledge + a growing technical stack in SQL, Power BI and Python. <br>
+✔ I turn audit-trained attention to detail into clean, reliable data analysis — from raw data to actionable insights. <br>
+✔ Currently deepening my SQL and Python skills, with a focus on financial process analysis. <br>
 
-Here are some ideas to get you started:
+<h2>Languages & Tools I use</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+<div align=left>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,mysql,git,github,vscode,html,css,js,c#&theme=dark" />
+  </a>
+</div>
+Also working daily with Power BI (DAX, Power Query) and Excel for reporting and financial data modeling.
