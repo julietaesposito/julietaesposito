@@ -12,7 +12,7 @@
 <p align="left">
 <div align=left>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,mysql,git,github,vscode,html,css,js,c#&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=py,mysql,git,github,vscode,html,css,js,cs&theme=dark" />
   </a>
 </div>
 Also working daily with Power BI (DAX, Power Query) and Excel for reporting and financial data modeling.
